@@ -39,9 +39,24 @@ a{
     display: flex;
 }
 
-.flex-center{
+.align-center{
     align-items: center;
+}
+
+.align-top{
+    align-items: top;
+}
+
+.justify-center{
     justify-content: center;
+}
+
+.justify-top{
+    justify-content: top;
+}
+
+.flex-column{
+    flex-direction: column;
 }
 
 .flex-gap{
