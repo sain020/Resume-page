@@ -33,6 +33,18 @@ a{
     height: 200vh;
 }
 
+#education{
+    background-image: url(assets/budgie-tennis-ball.gif);
+}
+
+#experience{
+    background-image: url(assets/budgie-explosion.gif);
+}
+
+#contact{
+    background-image: url(assets/budgie-doodle.gif);
+}
+
 /* Classes */
 
 .flex{
@@ -67,10 +79,16 @@ a{
     backdrop-filter: blur(15px);
 }
 
+.image-background{
+    background-size: cover;  
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
 .side-padding{
     padding: 0 5%;
 }
 
 .top-bottom-padding{
-    padding: 5% 0;
+    padding: 2.5% 0;
 }
