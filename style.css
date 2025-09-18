@@ -98,9 +98,6 @@ a{
 }
 
 .card{
-    width: 500px;
-    height: 150px;
-
     background-color: rgba(0, 0, 0, 0.5);
 
     padding: 2%;
@@ -110,11 +107,23 @@ a{
     border-radius: 15px;
 }
 
+#education .card{
+    height: 250px;
+    width: 100%;
+
+    margin: 0 10%;
+}
+
+#contact .card{
+    width: 500px;
+    height: 150px;
+}
+
 .card img{
     height: 100%; 
 
     aspect-ratio: 1 / 1;
-    object-fit: cover;
+    object-fit: contain;
     flex-shrink: 0; 
 
     background-color: rgba(0, 0, 0, 0.058);
@@ -131,21 +140,43 @@ a{
 }
 
 .card section h1{
-    font-size: 2.5rem;
     font-weight: bolder;
+
+    text-shadow: 0 0 5px black;
+
+    text-align: center;
+
+    flex: 1;
+}
+
+.card section h2, h3{
+    font-weight: lighter;
 
     text-shadow: 0 0 5px black;
 
     flex: 1;
 }
 
-.card section h2{
+#education .card section h1{
+    font-size: 4em;
+}
+
+#education .card section h2{
+    font-size: 2.5em;
+}
+
+#education .card section h3{
+    font-size: 1.5em;
+
+    flex: 0.6;
+}
+
+#contact .card section h1{
+    font-size: 2.5rem;
+}
+
+#contact .card section h2{
     font-size: 1.5rem;
-    font-weight: lighter;
-
-    text-shadow: 0 0 5px black;
-
-    flex: 1;
 }
 
 .title{
