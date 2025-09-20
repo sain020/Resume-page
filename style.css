@@ -92,7 +92,9 @@ a{
 .card-holder{
     width: 100%;
 
-    padding: 30px 5% 0 5%;
+    color: white;
+
+    padding: 30px 5%;
 
     flex-wrap: wrap;
 }
@@ -112,6 +114,45 @@ a{
     width: 100%;
 
     margin: 0 10%;
+}
+
+#experience .card{
+    width: 500px;
+    height: 250px;
+
+    text-align: center;
+}
+
+#experience .card h1{
+    font-size: 2.5em;
+}
+
+#experience .card h2{
+    font-size: 1.5em;
+    font-weight: lighter;
+}
+
+#experience .card .flex-container-1{
+    flex: 9;
+
+    gap: 2.5%;
+}
+
+#experience .card .flex-container-1 .flex-container-1b{
+    height: 150px;
+    gap: 5%;
+}
+
+#experience .card .flex-container-1 .flex-container-1b > * {
+    flex: 0 1 auto;  
+}
+
+#experience .card .flex-container-1 img{
+    height: 150px;
+}
+
+#experience .card .flex-container-2{
+    flex: 1;
 }
 
 #contact .card{
