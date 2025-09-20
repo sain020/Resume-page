@@ -54,6 +54,13 @@ a{
     background-image: url(assets/budgie-doodle.gif);
 }
 
+#footer{
+    background-color: black;
+    color: white;
+
+    height: 30px;
+}
+
 /* Classes */
 
 .background{
